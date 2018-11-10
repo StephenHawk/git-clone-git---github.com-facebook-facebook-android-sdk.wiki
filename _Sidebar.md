@@ -1,0 +1,1 @@
+https://github.com/StephenHawk/git-clone-git---github.com-facebook-facebook-android-sdk.wiki.git
